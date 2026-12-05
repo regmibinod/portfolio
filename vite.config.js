@@ -1,5 +1,14 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
+import tailwindcss from "@tailwindcss/vite";
 
-// Set base to "/<your-repo-name>/" for GitHub Pages
-export default defineConfig({ plugins: [react()], base: "/portfolio-pro/" });
+// Vite configuration with React and Tailwind CSS.
+export default defineConfig({
+  plugins: [
+    react(),
+    tailwindcss(),
+  ],
+
+  // GitHub Pages repository path.
+  base: "/portfolio-pro/",
+});

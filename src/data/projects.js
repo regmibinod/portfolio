@@ -1,42 +1,83 @@
-// Add a new project by adding one object to this array
+// Portfolio project data.
+// Add new project objects here whenever you complete more projects.
+
 export const projects = [
   {
-    id: "movie-app",
+    id: "binodshopzone",
     year: 2026,
-    title: "Movie App",
-    description: "Browse and search movies with a clean, responsive layout.",
-    summary: "A movie browser where visitors search titles and see details in a responsive grid.",
-    role: "Design and development",
-    image: "",
-    tags: ["React", "CSS", "API"],
-    features: ["Search movies by title", "Responsive card grid", "Deployed on GitHub Pages"],
-    liveUrl: "https://regmibinod.github.io/movie-app-react",
-    githubUrl: "https://github.com/regmibinod/movie-app-react",
+    title: "BinodShopZone",
+    subtitle: "Full-Stack eCommerce Application",
+
+    description:
+      "A full-stack eCommerce application featuring product management, customer authentication, shopping cart, checkout and order management.",
+
+    summary:
+      "Designed and developed a complete eCommerce application using React.js, ASP.NET Core and SQL Server, with separate customer and administration functionality.",
+
+    role: "Full-Stack Development",
+
+    image: `${import.meta.env.BASE_URL}images/binodshopzone/homepage.png`,
+
+    tags: [
+      "React.js",
+      "JavaScript",
+      "C#",
+      "ASP.NET Core",
+      "SQL Server",
+      "Tailwind CSS",
+    ],
+
+    features: [
+      "Customer registration and authentication",
+      "Product browsing and category management",
+      "Shopping cart and checkout functionality",
+      "Customer order history and order management",
+      "Admin dashboard and product management",
+      "Order status and inventory management",
+      "Responsive user interface",
+    ],
+
+    liveUrl:
+      "https://react-ecommerce-app-tau-liard.vercel.app/",
+
+    githubUrl:
+      "https://github.com/regmibinod/react-ecommerce-app",
   },
+
   {
-    id: "products-page",
-    year: 2026,
-    title: "Products Page",
-    description: "Product list with category filter and live search.",
-    summary: "A product listing page that filters by category and searches as you type.",
-    role: "Design and development",
-    image: "",
-    tags: ["React", "CSS"],
-    features: ["Category filter", "Live search", "Reusable ProductCard component"],
-    liveUrl: "#",
-    githubUrl: "#",
-  },
-  {
-    id: "appointment-booking",
-    year: 2026,
-    title: "Appointment Booking",
-    description: "Pick a time slot, book and cancel appointments.",
-    summary: "A booking system where users choose a free slot, confirm it and cancel later.",
-    role: "Full-stack development",
-    image: "",
-    tags: ["React", "Node", "Express"],
-    features: ["Available time slots", "Book and cancel", "Express REST API"],
-    liveUrl: "#",
-    githubUrl: "#",
+    id: "bud-auto",
+    year: 2021,
+    title: "Bud Auto",
+    subtitle: "Client Website Development",
+
+    description:
+      "A website independently developed for Bud Automotive & Auto Electrical Limited, presenting its automotive services and business information.",
+
+    summary:
+      "Designed and developed a business website using HTML, CSS and JavaScript, focusing on presenting company information and creating an accessible online presence.",
+
+    role: "Independent Client Project",
+
+    image: `${import.meta.env.BASE_URL}images/budauto/homepage.png`,
+
+    tags: [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Responsive Web Design",
+    ],
+
+    features: [
+      "Business homepage and company information",
+      "About and FAQ sections",
+      "Google review presentation",
+      "Google search-related content",
+      "Map and location information",
+      "Website layout and styling",
+    ],
+
+    liveUrl: "https://budauto.co.nz/",
+
+    githubUrl: "",
   },
 ];
